@@ -1,0 +1,31 @@
+{
+  "name": "ux-ui-builder-marketplace",
+  "owner": {
+    "name": "zeriong"
+  },
+  "metadata": {
+    "description": "e2e-measured UX/UI builder + art-director hard gate for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ux-ui-builder",
+      "source": "./plugins/ux-ui-builder",
+      "description": "Measure the real render (chrome-devtools) → art-director critique of the measured snapshots → iterate to elegant → hard-block commits until APPROVED. Zero-config.",
+      "version": "1.0.0",
+      "author": {
+        "name": "zeriong"
+      },
+      "keywords": [
+        "ux",
+        "ui",
+        "frontend",
+        "e2e",
+        "chrome-devtools",
+        "design-review",
+        "commit-gate"
+      ],
+      "category": "development"
+    }
+  ]
+}
