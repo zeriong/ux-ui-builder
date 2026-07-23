@@ -16,9 +16,11 @@ set -euo pipefail
 
 APPROVAL_DIR=".ux-ui/approvals"
 
-# UI file extensions that trigger the gate. Deliberately conservative (no bare
-# .ts/.js) so backend-only commits are never blocked. Override with UX_UI_GLOBS.
-DEFAULT_GLOBS='*.tsx *.jsx *.vue *.svelte *.astro *.css *.scss *.sass *.less *.html'
+# UI file extensions/paths that trigger the gate. Deliberately conservative (no bare
+# .ts/.js/.java, no bare .xml) so backend-only commits are never blocked. Covers web and
+# mobile UI: iOS (.swift/.storyboard/.xib), Android (Kotlin + res/layout XML), Flutter
+# (.dart). Override with UX_UI_GLOBS.
+DEFAULT_GLOBS='*.tsx *.jsx *.vue *.svelte *.astro *.css *.scss *.sass *.less *.html *.swift *.kt *.dart *.storyboard *.xib res/layout*/**/*.xml'
 
 hash_cmd() {
   if command -v shasum >/dev/null 2>&1; then shasum -a 256

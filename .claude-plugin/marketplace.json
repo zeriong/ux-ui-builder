@@ -11,8 +11,8 @@
     {
       "name": "ux-ui-builder",
       "source": "./plugins/ux-ui-builder",
-      "description": "Measure the real render (chrome-devtools) → art-director critique of the measured snapshots → iterate to elegant → hard-block commits until APPROVED. Zero-config.",
-      "version": "1.0.0",
+      "description": "Web + mobile: measure the real render (chrome-devtools for web; a mobile MCP or CLI snapshot harness for RN/Flutter/iOS/Android) → art-director critique of the measured snapshots → iterate to elegant → hard-block commits until APPROVED.",
+      "version": "1.1.0",
       "author": {
         "name": "zeriong"
       },
@@ -20,6 +20,11 @@
         "ux",
         "ui",
         "frontend",
+        "mobile",
+        "react-native",
+        "flutter",
+        "ios",
+        "android",
         "e2e",
         "chrome-devtools",
         "design-review",
